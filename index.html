@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            box-sizing: border-box;
+    
+        }
+        
+        div#capa-superior {
+            background-color: black;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+        }
+
+        div#capa-superior label {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div id="capa-superior">
+        <label for="Idioma">Idioma: </label>
+        <select name="idioma" id="idioma" onclick="cambioIdioma()">
+            <option value="es" selected>Español</option>
+            <option value="en">Inglés</option>
+
+        </select>
+
+        <label for="espa">Español:</label> 
+        <input type="radio" name="idioma" id="espa" value="es" checked> 
+        <label for="english">Inglés </label>
+        <input type="radio" name="idioma" value="en" id="english">
+        
+    </div>
+    <h1 id="titulo1">
+        Bienvenid@ a Consultoría Bosco
+    </h1>
+    <h2 id="titulo2">El lugar donde su empresa empieza a crecer</h2>
+    <p id="parrafo">En consultoria Bosco tenemos soluciones para su empresa, en marketing, administración y control de procesos</p>
+
+    <script>
+            function cambioIdioma() {
+            let idioma = document.getElementById("idioma").value;
+
+            if (idioma === "es") {
+                document.getElementById("titulo1").innerText = "Bienvenid@ a Consultoría Bosco";
+                document.getElementById("titulo2").innerText = "El lugar donde su empresa empieza a crecer";
+                document.getElementById("parrafo").innerText = "En consultoría Bosco tenemos soluciones para su empresa, en marketing, administración y control de procesos";
+            } else if (idioma === "en") {
+                document.getElementById("titulo1").innerText = "Welcome to Bosco Consulting";
+                document.getElementById("titulo2").innerText = "The place where your company starts to grow";
+                document.getElementById("parrafo").innerText = "At Bosco Consulting we have solutions for your company in marketing, management and process control";
+            }
+        }
+    </script>
+</body>
+</html>
